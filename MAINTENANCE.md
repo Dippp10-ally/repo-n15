@@ -6,4 +6,4 @@ Document configuration options
 
 ## Updated
 
-2026-12-28 13:47:00 UTC
+2026-12-29 13:12:14 UTC
